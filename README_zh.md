@@ -22,6 +22,8 @@
 
 **[👉 打开在线画廊 →](https://surgepix.ai/resources/zh/awesome-ppt-prompts?utm_source=github&utm_medium=readme&utm_campaign=ppt_prompts)**
 
+**[GPT Image 2.6 GIF 提示词](https://github.com/SurgePix/gpt-image-2-6-gif-prompts/blob/main/README_zh.md)** · 把分镜或品牌素材做成短动图。 [浏览 GIF 案例](https://surgepix.ai/resources/zh/gpt-image-2-6-gif-prompts?utm_source=github&utm_medium=readme&utm_campaign=gpt_image_2_6_gif_prompts&utm_content=ai_ppt_prompts)
+
 ---
 
 ## 📊 数据概览
